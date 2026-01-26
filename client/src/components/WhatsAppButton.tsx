@@ -1,5 +1,5 @@
-import { MessageCircle } from "lucide-react";
 import { motion } from "framer-motion";
+import { SiWhatsapp } from "react-icons/si";
 
 const WHATSAPP_NUMBER = "+27607008521";
 const WHATSAPP_MESSAGE = "Hello! I would like to make an enquiry about Irina Studio.";
@@ -12,16 +12,49 @@ export function WhatsAppButton() {
       href={whatsappUrl}
       target="_blank"
       rel="noopener noreferrer"
-      className="fixed bottom-6 right-6 z-50 bg-[#25D366] text-white rounded-full p-4 shadow-lg hover-elevate active-elevate-2"
-      initial={{ scale: 0, opacity: 0 }}
-      animate={{ scale: 1, opacity: 1 }}
-      transition={{ delay: 1, type: "spring", stiffness: 200 }}
-      whileHover={{ scale: 1.05 }}
-      whileTap={{ scale: 0.95 }}
+      style={{
+        position: 'fixed',
+        bottom: '1.5rem',
+        right: '1.5rem',
+        zIndex: 50,
+        display: 'flex',
+        alignItems: 'center',
+        gap: '0.75rem',
+        backgroundColor: '#25D366',
+        color: 'white',
+        borderRadius: '9999px',
+        paddingLeft: '1.25rem',
+        paddingRight: '1rem',
+        paddingTop: '0.75rem',
+        paddingBottom: '0.75rem',
+        boxShadow: '0 10px 25px -5px rgba(0, 0, 0, 0.15), 0 8px 10px -6px rgba(0, 0, 0, 0.1)',
+        textDecoration: 'none',
+      }}
+      initial={{ scale: 0, opacity: 0, x: 100 }}
+      animate={{ scale: 1, opacity: 1, x: 0 }}
+      transition={{ delay: 1.2, type: "spring", stiffness: 150, damping: 15 }}
+      whileHover={{ scale: 1.03, boxShadow: '0 15px 30px -5px rgba(0, 0, 0, 0.2)' }}
+      whileTap={{ scale: 0.97 }}
       data-testid="button-whatsapp"
     >
-      <MessageCircle className="h-6 w-6" />
-      <span className="sr-only">Contact us on WhatsApp</span>
+      <span style={{ fontSize: '0.875rem', fontWeight: 500, whiteSpace: 'nowrap' }}>
+        Chat with us
+      </span>
+      <div style={{ position: 'relative' }}>
+        <SiWhatsapp style={{ width: '1.25rem', height: '1.25rem' }} />
+        <span 
+          style={{
+            position: 'absolute',
+            top: '-4px',
+            right: '-4px',
+            width: '10px',
+            height: '10px',
+            backgroundColor: 'white',
+            borderRadius: '9999px',
+            animation: 'pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+          }}
+        />
+      </div>
     </motion.a>
   );
 }
