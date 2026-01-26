@@ -83,8 +83,8 @@ export default {
         },
       },
       fontFamily: {
-        sans: ["Inter", "var(--font-sans)", "sans-serif"],
-        serif: ["Cormorant Garamond", "Playfair Display", "var(--font-serif)", "serif"],
+        sans: ["Lato", "PT Sans", "var(--font-sans)", "sans-serif"],
+        serif: ["Playfair Display", "var(--font-serif)", "serif"],
         mono: ["var(--font-mono)", "monospace"],
       },
       keyframes: {

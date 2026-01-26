@@ -116,7 +116,7 @@ export default function IrinaHouse() {
             {offerings.map((offering, index) => (
               <motion.div
                 key={offering.title}
-                className="text-center p-8"
+                className="text-center p-8 bg-background rounded-md shadow-sm"
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}

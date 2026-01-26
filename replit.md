@@ -82,16 +82,21 @@ Preferred communication style: Simple, everyday language.
 - **Instagram**: Social links in footer (configured for future integration)
 
 ### Color Palette (Coastal Theme)
-- **Primary**: Ocean teal / deep sea green (hsl 175 40% 32%)
-- **Background**: Off-white / light stone (hsl 40 30% 97%)
-- **Card**: Sandy beige / warm cream (hsl 38 35% 94%)
-- **Accent**: Soft aqua blue (hsl 185 35% 85%)
+- **Background**: Very light, warm off-white / light stone (hsl 40 25% 97%)
+- **Foreground**: Deep, muted color softer than pure black (hsl 200 15% 20%)
+- **Primary**: Deep, calming ocean teal (hsl 185 45% 35%)
+- **Secondary**: Light, sandy beige / warm gray (hsl 38 25% 88%)
+- **Accent**: Muted gold for highlights and CTAs (hsl 42 40% 70%)
 - **Avoid**: Pure black, harsh contrast, loud/neon colors, corporate blues/greys
 
 ### Fonts
-- **Headings**: Cormorant Garamond (elegant serif with character)
-- **Body**: Inter (soft, readable sans-serif)
+- **Headings**: Playfair Display (elegant, expressive serif for artistic/poetic feel)
+- **Body**: Lato (clean, readable, modern sans-serif for grounded balance)
 - **Source**: Google Fonts CDN
+
+### UI Components
+- **Buttons**: Slightly rounded corners, solid primary color for main actions, subtle outline style for secondary actions
+- **Cards & Containers**: Soft shadows for depth/layering, gently rounded corners for soft organic feel
 
 ### Development Tools
 - **Replit Plugins**: Runtime error overlay, cartographer, and dev banner for Replit environment
