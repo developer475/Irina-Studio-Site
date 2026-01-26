@@ -1,0 +1,38 @@
+Role: You are an expert brand strategist and senior UI/UX designer.
+
+Project: Create a comprehensive website style guide for "Irina Studio".
+
+Brand Context: "Irina Studio" is a high-end, coastal lifestyle brand that embodies movement, art, and feminine expression. It's an experiential, emotional, and aesthetic journey into calm luxury and artistic storytelling. The brand has two distinct but related pillars:
+
+Irina House: A nurturing and grounded yoga studio focused on the connection between breath, space, and nature.
+Irina Floating Dress: A poetic, romantic, and artistic photography experience centered on feminine elegance and visual storytelling, often against natural landscapes.
+Core Keywords & Vibe:
+
+Coastal & Airy
+Calm & Serene
+Elegant & Luxurious
+Artistic & Poetic
+Natural & Grounded
+Feminine & Ethereal
+Minimal & Sophisticated
+Task: Based on the brand context, create a complete visual style guide for the website. The output should be clear, concise, and ready for a developer to implement.
+
+Deliverables:
+
+1. Color Palette: Provide a full color palette in HSL format (hsl(hue, saturation, lightness)). The palette should feel inspired by a serene coastal landscape: think sandy beaches, soft ocean tones, and warm, muted sunlight.
+
+Background: A very light, warm, off-white or light stone color.
+Foreground: A deep, muted color for primary text that is easy to read but softer than pure black.
+Primary: The main brand color. Should feel like a deep, calming ocean teal or blue.
+Secondary: A complementary color, like a light, sandy beige or warm gray.
+Accent: A subtle, warm color for highlights and call-to-actions, like a muted gold or dusty rose.
+Borders/Inputs: A neutral color that blends with the secondary and background tones.
+2. Typography: Recommend a font pairing that captures the brand's dual nature of elegance and clarity.
+
+Headline Font: Suggest an elegant, expressive serif font (e.g., Playfair Display, Loran, or similar) to be used for main titles and branding. Explain why it fits the "artistic" and "poetic" feel.
+Body Font: Suggest a clean, highly-readable, and modern sans-serif font (e.g., PT Sans, Lato, or similar) for paragraphs and UI elements. Explain why it provides a "grounded" and accessible balance.
+3. UI Component Styling: Describe the general aesthetic for key UI components.
+
+Buttons: How should they look? (e.g., "Slightly rounded corners, with solid primary color for main actions and a subtle outline style for secondary actions.")
+Cards & Containers: What is their appearance? (e.g., "Use soft shadows to create a sense of depth and layering. Keep corners gently rounded to maintain a soft, organic feel.")
+4. Overall Vision Statement: Write a single paragraph that summarizes the entire visual direction. This should be a guiding statement that encapsulates the mood and aesthetic. For example: "The visual identity of Irina Studio is one of understated coastal elegance. It blends clean, modern layouts with artistic, serif typography and a soft, nature-inspired color palette to create a space that feels both serene and sophisticated..."
