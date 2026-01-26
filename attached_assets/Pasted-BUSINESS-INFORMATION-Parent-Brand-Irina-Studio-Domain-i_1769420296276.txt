@@ -1,0 +1,260 @@
+BUSINESS INFORMATION
+Parent Brand: Irina Studio
+
+Domain: irinastudio.co.za
+
+Business Structure: One website, two businesses under one brand
+
+WhatsApp / Contact Number: +27 60 700 8521
+
+Sub-Brands
+Irina House – Yoga Studio
+
+Irina Floating Dress – Photography
+
+BUSINESS MODEL & POSITIONING
+Irina Studio is a creative lifestyle brand that brings together:
+
+Wellness & movement through yoga
+
+Art & expression through fine-art photography
+
+The website must communicate:
+
+Balance
+
+Femininity
+
+Creativity
+
+Calm luxury
+
+Artistic expression
+
+This is not a corporate website and not e-commerce.
+It is a brand, portfolio, and enquiry-driven website.
+
+PRIMARY WEBSITE OBJECTIVES
+Establish Irina Studio as a premium umbrella brand
+
+Clearly differentiate the two businesses while keeping brand unity
+
+Showcase photography and visual storytelling
+
+Drive enquiries via WhatsApp and contact form
+
+Encourage Instagram engagement
+
+DESIGN & UI/UX DIRECTION
+Overall Style
+Feminine
+
+Elegant
+
+Soft
+
+Calm
+
+Editorial
+
+Premium
+
+Avoid:
+
+Hard edges
+
+Loud colours
+
+Busy layouts
+
+Corporate or tech styling
+
+COLOUR PALETTE (GUIDELINE)
+Use soft, feminine tones such as:
+
+Warm beige / nude
+
+Soft blush
+
+Light cream / off-white
+
+Muted taupe or sand
+
+Optional muted gold accent
+
+Colours must complement floating dress photography and yoga imagery.
+
+TYPOGRAPHY
+Headings: Elegant serif or soft modern serif (e.g. Playfair Display, Cormorant)
+
+Body: Clean sans-serif (e.g. Inter, Lato)
+
+Generous spacing and breathable layouts
+
+WEBSITE STRUCTURE (SITEMAP)
+/
+├── Home
+├── Irina House (Yoga Studio)
+├── Irina Floating Dress (Photography)
+├── Contact
+├── Privacy Policy
+
+PAGE CONTENT GUIDELINES
+HOME PAGE
+Purpose: Introduce Irina Studio as the parent brand.
+
+Hero:
+
+Full-width photography
+
+Soft overlay text
+
+Headline example:
+Irina Studio
+Where movement meets art.
+
+Sections:
+
+Brief intro to Irina Studio
+
+Two visual blocks linking to:
+
+Irina House – Yoga Studio
+
+Irina Floating Dress – Photography
+
+Instagram preview
+
+Gentle CTA: “Get in Touch”
+
+IRINA HOUSE – YOGA STUDIO
+Purpose: Wellness and movement.
+
+Content:
+
+Calm introduction to the yoga space
+
+Philosophy of movement, balance, femininity
+
+Yoga offerings (high-level, no pricing unless later requested)
+
+Studio imagery (to be emailed)
+
+CTA:
+
+WhatsApp to Book / Enquire
+IRINA FLOATING DRESS – PHOTOGRAPHY
+Purpose: Visual storytelling and bookings.
+
+Content:
+
+Introduction to floating dress photography
+
+Emotional, artistic copy
+
+Portfolio / gallery layout
+
+Emphasis on elegance, femininity, experience
+
+CTA:
+
+Book a Photoshoot
+
+WhatsApp Enquiry
+
+CONTACT PAGE
+Must include:
+
+Contact form
+
+WhatsApp CTA
+
+Instagram button
+
+Soft, minimal layout
+
+IMAGES & MEDIA
+Photography-first design
+
+Large hero images
+
+Gallery-style layouts
+
+Images to be supplied via email:
+
+Yoga studio imagery
+
+Floating dress photography
+
+All images:
+
+Web-optimised
+
+Consistent tone
+
+Elegant framing
+
+LEAD GENERATION FEATURES (MANDATORY)
+Floating WhatsApp button (+27 60 700 8521)
+
+Contact form
+
+Clear enquiry CTAs
+
+Instagram social button
+
+No pricing displayed
+
+SEO & SCHEMA
+SEO
+Clean URLs
+
+Meta titles & descriptions
+
+Image alt text (descriptive, aesthetic-focused)
+
+Local optimisation (if studio location added later)
+
+Schema
+Organization
+
+LocalBusiness (optional, future-ready)
+
+ImageObject (for photography)
+
+TECHNICAL REQUIREMENTS
+Mobile-first responsive design
+
+Fast load times (<1.5s)
+
+HTTPS + SSL
+
+Smooth scrolling
+
+Clean CMS for content updates
+
+Scalable structure (future services or pages)
+
+INTEGRATIONS
+Instagram social button (link to profile)
+
+Floating WhatsApp button
+
+Contact form email routing
+
+Future-ready for booking tools (not required now)
+
+FINAL DELIVERABLE
+One cohesive, premium website
+
+Clear umbrella brand structure
+
+Two distinct business sections
+
+Feminine, elegant, photography-driven UI
+
+Enquiry-focused and social-ready
+
+Easy navigation between both businesses
+
+HTML 3811 characters 615 words 153 paragraphs
