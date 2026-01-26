@@ -2,9 +2,16 @@
 
 ## Overview
 
-Irina Studio is a creative lifestyle brand website that combines two businesses under one umbrella: **Irina House** (yoga studio) and **Irina Floating Dress** (fine-art photography). The website serves as a brand portfolio and enquiry-driven platform, not an e-commerce site. It emphasizes balance, femininity, creativity, calm luxury, and artistic expression.
+Irina Studio is a **coastal lifestyle brand** website that combines two businesses under one umbrella: **Irina House** (yoga studio) and **Irina Floating Dress** (fine-art photography). The website serves as a brand portfolio and enquiry-driven platform, not an e-commerce site.
 
-The primary objectives are to establish Irina Studio as a premium brand, differentiate the two sub-brands while maintaining unity, showcase photography and visual storytelling, and drive enquiries via WhatsApp and contact forms.
+**Brand Positioning**: "A coastal space for movement, art, and feminine expression"
+
+**Visual Themes**:
+- Coastal living with ocean waves and flow
+- Soft sunset tones and feminine elegance
+- Calm luxury and artistic storytelling
+
+The primary objectives are to establish Irina Studio as a premium brand, differentiate the two sub-brands while maintaining unity, showcase photography and visual storytelling, and drive enquiries via WhatsApp, Booking.com, and contact forms.
 
 ## User Preferences
 
@@ -74,9 +81,16 @@ Preferred communication style: Simple, everyday language.
 - **WhatsApp**: Floating button linking to +27 60 700 8521
 - **Instagram**: Social links in footer (configured for future integration)
 
+### Color Palette (Coastal Theme)
+- **Primary**: Ocean teal / deep sea green (hsl 175 40% 32%)
+- **Background**: Off-white / light stone (hsl 40 30% 97%)
+- **Card**: Sandy beige / warm cream (hsl 38 35% 94%)
+- **Accent**: Soft aqua blue (hsl 185 35% 85%)
+- **Avoid**: Pure black, harsh contrast, loud/neon colors, corporate blues/greys
+
 ### Fonts
-- **Primary**: Cormorant Garamond (serif, for headings)
-- **Secondary**: Inter (sans-serif, for body text)
+- **Headings**: Cormorant Garamond (elegant serif with character)
+- **Body**: Inter (soft, readable sans-serif)
 - **Source**: Google Fonts CDN
 
 ### Development Tools
