@@ -1,12 +1,14 @@
 import { Link } from "wouter";
 import { motion } from "framer-motion";
-import { ArrowRight, Heart, Sparkles, Leaf } from "lucide-react";
+import { ArrowRight, Heart, Sparkles, Leaf, Calendar } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Layout } from "@/components/Layout";
 import yogaHero from "@/assets/images/yoga-hero.png";
 import yoga1 from "@/assets/images/yoga-1.png";
 import yoga2 from "@/assets/images/yoga-2.png";
 import yoga3 from "@/assets/images/yoga-3.png";
+import userYoga1 from "@/assets/images/user-yoga-1.jpeg";
+import userYoga2 from "@/assets/images/user-yoga-2.jpeg";
 
 const fadeInUp = {
   initial: { opacity: 0, y: 30 },
@@ -34,6 +36,7 @@ const offerings = [
 
 export default function IrinaHouse() {
   const whatsappUrl = `https://wa.me/27607008521?text=${encodeURIComponent("Hello! I would like to enquire about yoga classes at Irina House.")}`;
+  const bookingUrl = "https://www.booking.com/Share-IeWwu3C";
 
   return (
     <Layout>
@@ -160,6 +163,25 @@ export default function IrinaHouse() {
               </motion.div>
             ))}
           </div>
+
+          <div className="grid md:grid-cols-2 gap-6 mt-6">
+            {[userYoga1, userYoga2].map((image, index) => (
+              <motion.div
+                key={`user-${index}`}
+                className="aspect-[4/3] overflow-hidden rounded-md"
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.8, delay: index * 0.15 }}
+              >
+                <img 
+                  src={image} 
+                  alt={`Irina House yoga experience ${index + 1}`}
+                  className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
+                />
+              </motion.div>
+            ))}
+          </div>
         </div>
       </section>
 
@@ -182,7 +204,7 @@ export default function IrinaHouse() {
             transition={{ duration: 0.8, delay: 0.2 }}
           >
             Ready to experience the transformative power of yoga? 
-            Reach out to learn more about our classes and schedule.
+            Reach out to learn more about our classes and schedule, or book your stay with us.
           </motion.p>
           <motion.div
             className="flex flex-col sm:flex-row items-center justify-center gap-4 mt-8"
@@ -191,14 +213,20 @@ export default function IrinaHouse() {
             viewport={{ once: true }}
             transition={{ duration: 0.8, delay: 0.4 }}
           >
+            <a href={bookingUrl} target="_blank" rel="noopener noreferrer">
+              <Button size="lg" data-testid="button-yoga-booking">
+                <Calendar className="mr-2 h-4 w-4" />
+                Book on Booking.com
+              </Button>
+            </a>
             <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">
-              <Button size="lg" data-testid="button-yoga-whatsapp">
+              <Button size="lg" variant="outline" data-testid="button-yoga-whatsapp">
                 WhatsApp to Book
                 <ArrowRight className="ml-2 h-4 w-4" />
               </Button>
             </a>
             <Link href="/contact">
-              <Button size="lg" variant="outline" data-testid="button-yoga-enquire">
+              <Button size="lg" variant="ghost" data-testid="button-yoga-enquire">
                 Enquire Now
               </Button>
             </Link>

@@ -3,6 +3,7 @@ import { Link, useLocation } from "wouter";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { motion, AnimatePresence } from "framer-motion";
+import irinaLogo from "@/assets/images/irina-studio-logo.png";
 
 const navLinks = [
   { href: "/", label: "Home" },
@@ -20,12 +21,12 @@ export function Header() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 sm:h-20">
           <Link href="/">
-            <span 
-              className="font-serif text-xl sm:text-2xl tracking-wide text-foreground cursor-pointer hover:opacity-80 transition-opacity"
+            <img 
+              src={irinaLogo} 
+              alt="Irina Studio" 
+              className="h-10 sm:h-12 w-auto cursor-pointer hover:opacity-80 transition-opacity"
               data-testid="link-logo"
-            >
-              Irina Studio
-            </span>
+            />
           </Link>
 
           <nav className="hidden md:flex items-center gap-8">
