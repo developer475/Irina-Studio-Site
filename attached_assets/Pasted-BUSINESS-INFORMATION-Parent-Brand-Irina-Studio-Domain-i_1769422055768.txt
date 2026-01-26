@@ -1,0 +1,279 @@
+BUSINESS INFORMATION
+
+Parent Brand: Irina Studio
+
+Domain: irinastudio.co.za
+
+Structure: One website, two sub-brands
+
+WhatsApp / Contact: +27 60 700 8521
+
+Sub-Brands
+
+Irina House — Yoga Studio
+
+Irina Floating Dress — Photography
+
+LOGO-INSPIRED DESIGN DIRECTION (MANDATORY)
+
+The website must visually resemble the logo, not generic yoga or photography templates.
+
+Visual Themes Extracted from Logo
+
+Coastal living
+
+Ocean waves and flow
+
+Soft sunset tones
+
+Feminine elegance
+
+Calm luxury
+
+Artistic storytelling
+
+Nature + home + creativity
+
+COLOUR PALETTE (DERIVED FROM LOGO)
+
+Use muted, natural, coastal tones, NOT flat pastels.
+
+Primary colours:
+
+Ocean teal / deep sea green
+
+Sandy beige / warm cream
+
+Soft aqua blue
+
+Muted sunset gold
+
+Off-white / light stone background
+
+Accent usage:
+
+Gold tones for subtle highlights
+
+Dark teal for headings
+
+White space for breath and calm
+
+Avoid:
+
+Pure black
+
+Harsh contrast
+
+Loud or neon colours
+
+Corporate blues or greys
+
+TYPOGRAPHY
+
+Headings: Elegant serif with character (evokes heritage and femininity)
+
+Body: Soft, readable sans-serif
+
+Typography must feel:
+
+Calm
+
+Editorial
+
+Romantic
+
+Premium
+
+Large headings, generous spacing, slow rhythm.
+
+BRAND POSITIONING
+
+Irina Studio represents a coastal lifestyle brand where:
+
+Movement meets art
+
+Wellness meets beauty
+
+Home meets creativity
+
+This is not a fitness website and not a commercial photography site.
+It is experiential, emotional, and aesthetic.
+
+WEBSITE STRUCTURE (SITEMAP)
+/
+├── Home
+├── Irina House (Yoga Studio)
+├── Irina Floating Dress (Photography)
+├── Contact
+├── Privacy Policy
+
+PAGE CONTENT & STYLE GUIDELINES
+HOME PAGE
+
+Purpose: Establish mood, emotion, and brand identity.
+
+Hero:
+
+Full-width image
+
+Soft gradient overlay
+
+Logo-inspired colours
+
+Headline example:
+Irina Studio
+A coastal space for movement, art, and feminine expression.
+
+Sections:
+
+Short brand story
+
+Two large visual blocks linking to:
+
+Yoga Studio
+
+Photography
+
+Instagram preview strip
+
+Gentle enquiry CTA
+
+IRINA HOUSE – YOGA STUDIO
+
+Tone:
+
+Calm
+
+Grounded
+
+Nurturing
+
+Content:
+
+Philosophy of movement and breath
+
+Connection to space and nature
+
+Studio imagery (to be emailed)
+
+CTA:
+
+WhatsApp to Enquire or Book
+
+IRINA FLOATING DRESS – PHOTOGRAPHY
+
+Tone:
+
+Poetic
+
+Romantic
+
+Artistic
+
+Content:
+
+Experience-focused copy
+
+Gallery-first layout
+
+Minimal text, strong visuals
+
+CTA:
+
+Book a Photoshoot
+
+WhatsApp Enquiry
+
+CONTACT PAGE
+
+Design:
+
+Clean
+
+Soft background
+
+Minimal form
+
+Include:
+
+Contact form
+
+Floating WhatsApp button
+
+Instagram button
+
+Calm closing message
+
+IMAGES & MEDIA
+
+Large, immersive visuals
+
+Photography-led layouts
+
+Natural light
+
+Coastal tones
+
+Yoga & floating dress imagery supplied via email
+
+All images:
+
+Web-optimised
+
+Consistent colour grading
+
+No harsh filters
+
+LEAD GENERATION FEATURES (MANDATORY)
+
+Floating WhatsApp button (+27 60 700 8521)
+
+Contact form
+
+Soft CTAs (no aggressive sales language)
+
+Instagram social button
+
+SEO & STRUCTURE
+
+Clean URLs
+
+Elegant meta titles & descriptions
+
+Image alt text focused on mood and experience
+
+Schema:
+
+Organization
+
+ImageObject
+
+LocalBusiness (optional future use)
+
+TECHNICAL REQUIREMENTS
+
+Mobile-first
+
+Fast load times
+
+Smooth scrolling
+
+Subtle transitions
+
+HTTPS + SSL
+
+CMS editable content
+
+Future-ready for bookings or events
+
+FINAL DELIVERABLE
+
+One cohesive, logo-aligned website
+
+Coastal, feminine, premium aesthetic
+
+Clear separation of yoga and photography
+
+Strong emotional branding
+
+Enquiry-driven, not transactional

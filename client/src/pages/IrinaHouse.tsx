@@ -69,7 +69,7 @@ export default function IrinaHouse() {
             className="mt-6 text-lg text-white/90 font-light max-w-xl mx-auto"
             variants={fadeInUp}
           >
-            A sanctuary for wellness, balance, and feminine strength
+            A sanctuary for wellness, connection, and inner peace
           </motion.p>
         </motion.div>
       </section>
@@ -185,7 +185,7 @@ export default function IrinaHouse() {
         </div>
       </section>
 
-      <section className="py-20 sm:py-28 px-4 bg-primary/5">
+      <section className="py-20 sm:py-28 px-4 bg-accent/30">
         <div className="max-w-4xl mx-auto text-center">
           <motion.h2 
             className="font-serif text-3xl sm:text-4xl text-foreground"

@@ -46,10 +46,10 @@ export default function Home() {
             Irina Studio
           </motion.h1>
           <motion.p 
-            className="mt-6 text-lg sm:text-xl text-white/90 font-light tracking-wide"
+            className="mt-6 text-lg sm:text-xl text-white/90 font-light tracking-wide max-w-2xl mx-auto"
             variants={fadeInUp}
           >
-            Where movement meets art
+            A coastal space for movement, art, and feminine expression
           </motion.p>
           <motion.div 
             className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4"
@@ -89,7 +89,7 @@ export default function Home() {
             viewport={{ once: true }}
             transition={{ duration: 0.8 }}
           >
-            A Creative Lifestyle Brand
+            A Coastal Lifestyle Brand
           </motion.h2>
           <motion.p 
             className="mt-6 text-muted-foreground text-lg leading-relaxed max-w-2xl mx-auto"
@@ -98,9 +98,9 @@ export default function Home() {
             viewport={{ once: true }}
             transition={{ duration: 0.8, delay: 0.2 }}
           >
-            Irina Studio brings together wellness and movement through yoga, 
-            and art and expression through fine-art photography. We celebrate 
-            balance, femininity, creativity, and calm luxury.
+            Irina Studio is a coastal lifestyle brand where movement meets art, 
+            wellness meets beauty, and home meets creativity. We celebrate 
+            balance, femininity, and calm luxury through yoga and fine-art photography.
           </motion.p>
         </div>
       </section>
@@ -219,7 +219,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="py-20 sm:py-28 px-4 bg-primary/5">
+      <section className="py-20 sm:py-28 px-4 bg-accent/30">
         <div className="max-w-4xl mx-auto text-center">
           <motion.h2 
             className="font-serif text-3xl sm:text-4xl text-foreground"
