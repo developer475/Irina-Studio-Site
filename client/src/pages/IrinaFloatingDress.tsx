@@ -3,10 +3,23 @@ import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Layout } from "@/components/Layout";
-import floatingDressHero from "@/assets/images/floating-dress-hero.png";
-import floatingDress1 from "@/assets/images/floating-dress-1.png";
-import floatingDress2 from "@/assets/images/floating-dress-2.png";
-import floatingDress3 from "@/assets/images/floating-dress-3.png";
+
+import imgHero from "@assets/Facetune_13-11-2025-19-52-04_1770704092436.jpg";
+import img9424 from "@assets/IMG_9424_1770703977706.jpg";
+import img9396 from "@assets/IMG_9396_1770703985709.jpg";
+import img9362 from "@assets/IMG_9362_1770703994539.jpg";
+import img4065 from "@assets/IMG_4065_1770704004303.jpg";
+import img4063 from "@assets/IMG_4063_1770704015969.png";
+import img4061 from "@assets/IMG_4061_1770704028293.jpg";
+import img4060 from "@assets/IMG_4060_1770704044080.png";
+import img4023 from "@assets/IMG_4023_1770704054700.png";
+import img3853 from "@assets/IMG_3853_1770704092437.jpg";
+import img3893 from "@assets/IMG_3893_1770704092438.jpg";
+import img3915 from "@assets/IMG_3915_1770704092438.jpg";
+import img3954 from "@assets/IMG_3954_1770704092439.jpg";
+import img3970 from "@assets/IMG_3970_1770704092440.jpg";
+import img4017 from "@assets/IMG_4017_1770704092440.png";
+import img4019 from "@assets/IMG_4019_1770704092441.png";
 
 const fadeInUp = {
   initial: { opacity: 0, y: 30 },
@@ -14,7 +27,24 @@ const fadeInUp = {
   transition: { duration: 0.8, ease: "easeOut" }
 };
 
-const galleryImages = [floatingDress1, floatingDress2, floatingDress3];
+const galleryImages = [
+  { src: img4017, alt: "Floating dress above the clouds at sunset" },
+  { src: img4019, alt: "Floating dress silhouette with golden moon reflection" },
+  { src: img9396, alt: "Purple flowing dress on coastal rocks" },
+  { src: img4065, alt: "Red dress surrounded by roses" },
+  { src: img3893, alt: "Red flowing dress by the ocean" },
+  { src: img9362, alt: "Black dress under the bridge by crashing waves" },
+  { src: img4063, alt: "Joyful moment in red dress with white peonies" },
+  { src: img3853, alt: "Red dress dancing on beach rocks" },
+  { src: img4023, alt: "Red dress flowing in desert sunset" },
+  { src: img9424, alt: "Black dress draped over coastal rocks" },
+  { src: img3915, alt: "Red dress caught by the wind on the beach" },
+  { src: img4061, alt: "Red dress laid among white flowers" },
+  { src: img3954, alt: "Red dress by the ocean with trailing fabric" },
+  { src: img3970, alt: "Red flowing dress with ocean waves behind" },
+  { src: img4060, alt: "Red dress among crimson flowers" },
+  { src: imgHero, alt: "Teal dress on coastal rocks by the sea" },
+];
 
 export default function IrinaFloatingDress() {
   const whatsappUrl = `https://wa.me/27607008521?text=${encodeURIComponent("Hello! I would like to enquire about a floating dress photoshoot.")}`;
@@ -24,7 +54,7 @@ export default function IrinaFloatingDress() {
       <section className="relative min-h-[80vh] flex items-center justify-center overflow-hidden">
         <div 
           className="absolute inset-0 bg-cover bg-center"
-          style={{ backgroundImage: `url(${floatingDressHero})` }}
+          style={{ backgroundImage: `url(${imgHero})` }}
         >
           <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/40 to-black/60" />
         </div>
@@ -56,21 +86,37 @@ export default function IrinaFloatingDress() {
       </section>
 
       <section className="py-16 sm:py-24 px-4 bg-background">
-        <div className="max-w-6xl mx-auto">
-          <div className="grid md:grid-cols-3 gap-6">
+        <div className="max-w-7xl mx-auto">
+          <motion.div 
+            className="text-center mb-12"
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.8 }}
+          >
+            <h2 className="font-serif text-3xl sm:text-4xl text-foreground">
+              Portfolio
+            </h2>
+            <p className="mt-4 text-muted-foreground max-w-xl mx-auto italic">
+              Each image tells a story of elegance, nature, and feminine expression
+            </p>
+          </motion.div>
+
+          <div className="columns-1 sm:columns-2 lg:columns-3 gap-4 space-y-4">
             {galleryImages.map((image, index) => (
               <motion.div
                 key={index}
-                className="aspect-[3/4] overflow-hidden rounded-md"
+                className="break-inside-avoid overflow-hidden rounded-md"
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.8, delay: index * 0.15 }}
+                viewport={{ once: true, margin: "-50px" }}
+                transition={{ duration: 0.6, delay: (index % 3) * 0.1 }}
               >
                 <img 
-                  src={image} 
-                  alt={`Floating dress photography ${index + 1}`}
-                  className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
+                  src={image.src} 
+                  alt={image.alt}
+                  className="w-full h-auto object-cover hover:scale-105 transition-transform duration-700"
+                  loading={index < 6 ? "eager" : "lazy"}
                   data-testid={`img-portfolio-${index + 1}`}
                 />
               </motion.div>

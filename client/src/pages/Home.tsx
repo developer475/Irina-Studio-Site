@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Layout } from "@/components/Layout";
 import heroMain from "@/assets/images/hero-main.png";
 import yogaHero from "@/assets/images/yoga-hero.png";
-import floatingDressHero from "@/assets/images/floating-dress-hero.png";
+import floatingDressHero from "@assets/Facetune_13-11-2025-19-52-04_1770704092436.jpg";
 
 const fadeInUp = {
   initial: { opacity: 0, y: 30 },
