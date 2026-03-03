@@ -162,6 +162,121 @@ export default function IrinaFloatingDress() {
         </div>
       </section>
 
+      <section className="py-16 sm:py-24 px-4 bg-background">
+        <div className="max-w-5xl mx-auto">
+          <motion.div
+            className="text-center mb-12"
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.8 }}
+          >
+            <p className="text-primary text-sm tracking-widest uppercase mb-3" data-testid="text-packages-label">Flying Dress · South Coast</p>
+            <h2 className="font-serif text-3xl sm:text-4xl text-foreground" data-testid="text-packages-heading">Our Packages</h2>
+          </motion.div>
+
+          <div className="grid md:grid-cols-2 gap-8">
+            <motion.div
+              className="bg-card rounded-md shadow-sm border border-border p-8 flex flex-col"
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.6 }}
+              data-testid="card-wow-package"
+            >
+              <p className="text-primary text-xs tracking-widest uppercase mb-2">Flying Dress</p>
+              <h3 className="font-serif text-2xl sm:text-3xl text-foreground">WOW Package</h3>
+              <p className="text-3xl font-serif text-primary mt-2 mb-4">R2 000</p>
+              <p className="text-muted-foreground text-sm italic mb-6">All included — your complete Flying Dress Experience</p>
+              <ul className="space-y-3 text-foreground text-sm flex-1">
+                <li className="flex items-start gap-2"><span className="text-primary mt-0.5">✦</span> Use of Flying Dress</li>
+                <li className="flex items-start gap-2"><span className="text-primary mt-0.5">✦</span> 20–25 professionally edited photos</li>
+                <li className="flex items-start gap-2"><span className="text-primary mt-0.5">✦</span> WOW effect photos by AI ✨</li>
+                <li className="flex items-start gap-2"><span className="text-primary mt-0.5">✦</span> GlamBot-style cinematic video</li>
+                <li className="flex items-start gap-2"><span className="text-primary mt-0.5">✦</span> 1 cinematic video (with drone-style movement)</li>
+                <li className="flex items-start gap-2"><span className="text-primary mt-0.5">✦</span> 1 slow-motion video with music</li>
+                <li className="flex items-start gap-2"><span className="text-primary mt-0.5">✦</span> Professional posing & creative direction</li>
+                <li className="flex items-start gap-2 text-muted-foreground"><span className="mt-0.5">✦</span> Makeup by Nargis (by appointment, not included)</li>
+              </ul>
+              <div className="mt-8 pt-6 border-t border-border">
+                <p className="text-xs tracking-widest uppercase text-muted-foreground mb-3">Bookings</p>
+                <div className="flex flex-col sm:flex-row gap-3">
+                  <a href="https://wa.me/27607008521?text=Hi%20Irina!%20I%27d%20like%20to%20book%20the%20WOW%20Package." target="_blank" rel="noopener noreferrer" className="flex-1" data-testid="link-wow-whatsapp">
+                    <Button className="w-full" size="sm" data-testid="button-wow-whatsapp">
+                      WhatsApp: 060 700 8521
+                    </Button>
+                  </a>
+                  <a href="https://instagram.com/livax75" target="_blank" rel="noopener noreferrer" className="flex-1" data-testid="link-wow-instagram">
+                    <Button className="w-full" variant="outline" size="sm" data-testid="button-wow-instagram">
+                      @livax75
+                    </Button>
+                  </a>
+                </div>
+              </div>
+            </motion.div>
+
+            <motion.div
+              className="bg-card rounded-md shadow-sm border border-border p-8 flex flex-col"
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.6, delay: 0.15 }}
+              data-testid="card-birthday-package"
+            >
+              <p className="text-primary text-xs tracking-widest uppercase mb-2">Flying Dress · by Irina</p>
+              <h3 className="font-serif text-2xl sm:text-3xl text-foreground">Birthday Photoshoot</h3>
+              <div className="flex items-baseline gap-3 mt-2 mb-4">
+                <p className="text-3xl font-serif text-primary">R1 500</p>
+                <span className="text-muted-foreground text-sm">| 1 Hour</span>
+              </div>
+              <ul className="space-y-3 text-foreground text-sm flex-1">
+                <li className="flex items-start gap-2"><span className="text-primary mt-0.5">✦</span> 20–25 edited high-resolution photos</li>
+                <li className="flex items-start gap-2"><span className="text-primary mt-0.5">✦</span> Edited birthday song — a custom song created for your video</li>
+                <li className="flex items-start gap-2"><span className="text-primary mt-0.5">✦</span> Choice of location (beach / garden / urban / home)</li>
+                <li className="flex items-start gap-2"><span className="text-primary mt-0.5">✦</span> Creative direction matching your birthday theme</li>
+              </ul>
+              <p className="text-muted-foreground text-sm mt-4 italic">Delivery in 3–5 days</p>
+
+              <div className="mt-8 pt-6 border-t border-border">
+                <p className="text-xs tracking-widest uppercase text-muted-foreground mb-3">Bookings</p>
+                <div className="flex flex-col sm:flex-row gap-3">
+                  <a href="https://wa.me/27607008521?text=Hi%20Irina!%20I%27d%20like%20to%20book%20the%20Birthday%20Photoshoot." target="_blank" rel="noopener noreferrer" className="flex-1" data-testid="link-birthday-whatsapp">
+                    <Button className="w-full" size="sm" data-testid="button-birthday-whatsapp">
+                      WhatsApp: 060 700 8521
+                    </Button>
+                  </a>
+                  <a href="https://instagram.com/livax75" target="_blank" rel="noopener noreferrer" className="flex-1" data-testid="link-birthday-instagram">
+                    <Button className="w-full" variant="outline" size="sm" data-testid="button-birthday-instagram">
+                      @livax75
+                    </Button>
+                  </a>
+                </div>
+              </div>
+
+              <div className="mt-6 pt-6 border-t border-border">
+                <p className="text-xs tracking-widest uppercase text-muted-foreground mb-2">Optional Add-on</p>
+                <div className="bg-secondary/50 rounded-md p-4">
+                  <p className="font-serif text-lg text-foreground">Professional Makeup by Nargis</p>
+                  <p className="text-primary font-serif text-xl mt-1">R700</p>
+                  <div className="flex flex-col sm:flex-row gap-2 mt-3">
+                    <a href="https://wa.me/27791054286?text=Hi%20Nargis!%20I%27d%20like%20to%20book%20makeup%20for%20a%20birthday%20photoshoot." target="_blank" rel="noopener noreferrer" data-testid="link-nargis-whatsapp">
+                      <Button variant="outline" size="sm" data-testid="button-nargis-whatsapp">
+                        WhatsApp: 079 105 4286
+                      </Button>
+                    </a>
+                    <a href="https://instagram.com/Nargismua" target="_blank" rel="noopener noreferrer" data-testid="link-nargis-instagram">
+                      <Button variant="outline" size="sm" data-testid="button-nargis-instagram">
+                        @Nargismua
+                      </Button>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </motion.div>
+          </div>
+        </div>
+      </section>
+
       <section className="py-20 sm:py-28 px-4 bg-accent/30">
         <div className="max-w-4xl mx-auto text-center">
           <motion.h2 
