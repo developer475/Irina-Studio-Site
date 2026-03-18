@@ -251,7 +251,7 @@ export default function Contact() {
                   behind-the-scenes moments, and updates.
                 </p>
                 <a 
-                  href="https://www.instagram.com" 
+                  href="https://www.instagram.com/livax75/" 
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-3 text-foreground hover:text-primary transition-colors"

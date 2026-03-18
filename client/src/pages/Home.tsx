@@ -218,7 +218,7 @@ export default function Home() {
             transition={{ duration: 0.8, delay: 0.4 }}
           >
             <a
-              href="https://www.instagram.com"
+              href="https://www.instagram.com/livax75/"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-3 mt-8 text-foreground hover:text-primary transition-colors"
