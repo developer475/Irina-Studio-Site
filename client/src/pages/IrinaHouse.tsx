@@ -7,7 +7,7 @@ import yogaHero from "@assets/704720598_1773817071761.jpg";
 import yoga1 from "@assets/427437507_1773818619436.jpg";
 import yoga2 from "@assets/449291016_1773818619438.jpg";
 import yoga3 from "@assets/545588686_1773818640486.jpg";
-import userYoga1 from "@assets/449291016_1773818619438.jpg";
+import userYoga1 from "@assets/449292917_1773818935205.jpg";
 import userYoga2 from "@assets/427437507_1773818619436.jpg";
 
 const fadeInUp = {
