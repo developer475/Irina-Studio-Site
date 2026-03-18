@@ -125,7 +125,7 @@ export default function Home() {
                   <div className="aspect-[4/5] overflow-hidden rounded-md">
                     <img
                       src={yogaHero}
-                      alt="Irina House Yoga Studio"
+                      alt="Irina House Coastal Guest Houses"
                       className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                     />
                   </div>
@@ -136,11 +136,10 @@ export default function Home() {
                     >
                       Irina House
                     </h3>
-                    <p className="mt-2 text-muted-foreground">Yoga Studio</p>
+                    <p className="mt-2 text-muted-foreground">Coastal Guest Houses</p>
                     <p className="mt-4 text-muted-foreground leading-relaxed">
-                      A sanctuary for wellness and movement. Discover balance,
-                      strength, and inner peace through our mindful yoga
-                      practice.
+                      Two private guest houses on the South Coast with ocean
+                      views, a pool, and complimentary yoga for guests.
                     </p>
                     <div className="mt-6 flex items-center text-primary font-medium">
                       <span>Explore</span>
