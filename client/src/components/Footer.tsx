@@ -39,7 +39,7 @@ export function Footer() {
               </Link>
               <Link href="/irina-floating-dress">
                 <span className="text-sm text-muted-foreground hover:text-foreground transition-colors cursor-pointer" data-testid="link-footer-photography">
-                  Irina Floating Dress
+                  Irina Flying Dress
                 </span>
               </Link>
               <Link href="/contact">

@@ -162,7 +162,7 @@ export default function Home() {
                   <div className="aspect-[4/5] overflow-hidden rounded-md">
                     <img
                       src={floatingDressHero}
-                      alt="Irina Floating Dress Photography"
+                      alt="Irina Flying Dress Photography"
                       className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                     />
                   </div>
@@ -171,12 +171,12 @@ export default function Home() {
                       className="font-serif text-2xl sm:text-3xl text-foreground"
                       data-testid="text-photography-title"
                     >
-                      Irina Floating Dress
+                      Irina Flying Dress
                     </h3>
                     <p className="mt-2 text-muted-foreground">Photography</p>
                     <p className="mt-4 text-muted-foreground leading-relaxed">
                       Fine-art photography that captures ethereal beauty and
-                      feminine elegance through the art of floating dress
+                      feminine elegance through the art of flying dress
                       imagery.
                     </p>
                     <div className="mt-6 flex items-center text-primary font-medium">

@@ -28,8 +28,8 @@ const fadeInUp = {
 };
 
 const galleryImages = [
-  { src: img4017, alt: "Floating dress above the clouds at sunset" },
-  { src: img4019, alt: "Floating dress silhouette with golden moon reflection" },
+  { src: img4017, alt: "Flying dress above the clouds at sunset" },
+  { src: img4019, alt: "Flying dress silhouette with golden moon reflection" },
   { src: img9396, alt: "Purple flowing dress on coastal rocks" },
   { src: img4065, alt: "Red dress surrounded by roses" },
   { src: img3893, alt: "Red flowing dress by the ocean" },
@@ -47,7 +47,7 @@ const galleryImages = [
 ];
 
 export default function IrinaFloatingDress() {
-  const whatsappUrl = `https://wa.me/27607008521?text=${encodeURIComponent("Hello! I would like to enquire about a floating dress photoshoot.")}`;
+  const whatsappUrl = `https://wa.me/27607008521?text=${encodeURIComponent("Hello! I would like to enquire about a flying dress photoshoot.")}`;
 
   return (
     <Layout>
@@ -74,7 +74,7 @@ export default function IrinaFloatingDress() {
             className="font-serif text-5xl sm:text-6xl md:text-7xl text-white tracking-wide"
             variants={fadeInUp}
           >
-            Irina Floating Dress
+            Irina Flying Dress
           </motion.h1>
           <motion.p 
             className="mt-6 text-xl text-white/90 font-light max-w-xl mx-auto italic"
@@ -134,7 +134,7 @@ export default function IrinaFloatingDress() {
             viewport={{ once: true }}
             transition={{ duration: 0.8 }}
           >
-            "Floating dress photography captures the poetry of movement, 
+            "Flying dress photography captures the poetry of movement, 
             the grace of flowing fabric, and the timeless beauty 
             of feminine expression."
           </motion.p>
@@ -196,7 +196,6 @@ export default function IrinaFloatingDress() {
                 <li className="flex items-start gap-2"><span className="text-primary mt-0.5">✦</span> 1 cinematic video (with drone-style movement)</li>
                 <li className="flex items-start gap-2"><span className="text-primary mt-0.5">✦</span> 1 slow-motion video with music</li>
                 <li className="flex items-start gap-2"><span className="text-primary mt-0.5">✦</span> Professional posing & creative direction</li>
-                <li className="flex items-start gap-2 text-muted-foreground"><span className="mt-0.5">✦</span> Makeup by Nargis (by appointment, not included)</li>
               </ul>
               <div className="mt-8 pt-6 border-t border-border">
                 <p className="text-xs tracking-widest uppercase text-muted-foreground mb-3">Bookings</p>
@@ -206,7 +205,7 @@ export default function IrinaFloatingDress() {
                       WhatsApp: 060 700 8521
                     </Button>
                   </a>
-                  <a href="https://instagram.com/livax75" target="_blank" rel="noopener noreferrer" className="flex-1" data-testid="link-wow-instagram">
+                  <a href="https://www.instagram.com/livax75/" target="_blank" rel="noopener noreferrer" className="flex-1" data-testid="link-wow-instagram">
                     <Button className="w-full" variant="outline" size="sm" data-testid="button-wow-instagram">
                       @livax75
                     </Button>
@@ -245,7 +244,7 @@ export default function IrinaFloatingDress() {
                       WhatsApp: 060 700 8521
                     </Button>
                   </a>
-                  <a href="https://instagram.com/livax75" target="_blank" rel="noopener noreferrer" className="flex-1" data-testid="link-birthday-instagram">
+                  <a href="https://www.instagram.com/livax75/" target="_blank" rel="noopener noreferrer" className="flex-1" data-testid="link-birthday-instagram">
                     <Button className="w-full" variant="outline" size="sm" data-testid="button-birthday-instagram">
                       @livax75
                     </Button>
@@ -253,25 +252,6 @@ export default function IrinaFloatingDress() {
                 </div>
               </div>
 
-              <div className="mt-6 pt-6 border-t border-border">
-                <p className="text-xs tracking-widest uppercase text-muted-foreground mb-2">Optional Add-on</p>
-                <div className="bg-secondary/50 rounded-md p-4">
-                  <p className="font-serif text-lg text-foreground">Professional Makeup by Nargis</p>
-                  <p className="text-primary font-serif text-xl mt-1">R700</p>
-                  <div className="flex flex-col sm:flex-row gap-2 mt-3">
-                    <a href="https://wa.me/27791054286?text=Hi%20Nargis!%20I%27d%20like%20to%20book%20makeup%20for%20a%20birthday%20photoshoot." target="_blank" rel="noopener noreferrer" data-testid="link-nargis-whatsapp">
-                      <Button variant="outline" size="sm" data-testid="button-nargis-whatsapp">
-                        WhatsApp: 079 105 4286
-                      </Button>
-                    </a>
-                    <a href="https://instagram.com/Nargismua" target="_blank" rel="noopener noreferrer" data-testid="link-nargis-instagram">
-                      <Button variant="outline" size="sm" data-testid="button-nargis-instagram">
-                        @Nargismua
-                      </Button>
-                    </a>
-                  </div>
-                </div>
-              </div>
             </motion.div>
           </div>
         </div>

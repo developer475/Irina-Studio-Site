@@ -8,7 +8,7 @@ import irinaLogo from "@/assets/images/irina-studio-logo.png";
 const navLinks = [
   { href: "/", label: "Home" },
   { href: "/irina-house", label: "Irina House" },
-  { href: "/irina-floating-dress", label: "Irina Floating Dress" },
+  { href: "/irina-floating-dress", label: "Irina Flying Dress" },
   { href: "/contact", label: "Contact" },
 ];
 

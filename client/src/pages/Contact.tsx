@@ -89,8 +89,8 @@ export default function Contact() {
               className="mt-4 text-muted-foreground text-lg max-w-xl mx-auto"
               variants={fadeInUp}
             >
-              We'd love to hear from you. Reach out for enquiries about yoga 
-              classes or to book your floating dress photoshoot.
+              We'd love to hear from you. Reach out for enquiries about 
+              our guest houses or to book your flying dress photoshoot.
             </motion.p>
           </motion.div>
 
@@ -175,8 +175,8 @@ export default function Contact() {
                       </SelectTrigger>
                       <SelectContent>
                         <SelectItem value="general">General Enquiry</SelectItem>
-                        <SelectItem value="yoga">Irina House - Yoga</SelectItem>
-                        <SelectItem value="photography">Irina Floating Dress - Photography</SelectItem>
+                        <SelectItem value="accommodation">Irina House - Guest Houses</SelectItem>
+                        <SelectItem value="photography">Irina Flying Dress - Photography</SelectItem>
                       </SelectContent>
                     </Select>
                   </div>

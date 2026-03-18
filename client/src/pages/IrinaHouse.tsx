@@ -25,7 +25,7 @@ const features = [
   {
     icon: Sun,
     title: "Two Private Guest Houses",
-    description: "Choose from two beautifully furnished self-catering guest houses, each designed for comfort and coastal relaxation."
+    description: "Choose between a spacious 2-bedroom guest house or a cosy 1-bedroom unit — both beautifully furnished and fully self-catering."
   },
   {
     icon: Coffee,
@@ -87,15 +87,16 @@ export default function IrinaHouse() {
               Welcome to Irina House
             </h2>
             <p className="mt-6 text-muted-foreground text-lg leading-relaxed max-w-2xl mx-auto">
-              Nestled along the beautiful South Coast, Irina House offers two private 
-              guest houses perfect for couples, families, or anyone looking for a 
-              peaceful escape by the sea. Enjoy ocean views, a sparkling pool, and 
-              the warm hospitality of coastal living.
+              Nestled along the beautiful South Coast, Irina House offers two private, 
+              self-catering guest houses — a spacious 2-bedroom unit and a cosy 1-bedroom 
+              unit — perfect for couples, families, or anyone looking for a 
+              peaceful escape by the sea.
             </p>
             <p className="mt-4 text-muted-foreground text-lg leading-relaxed max-w-2xl mx-auto">
-              Whether you're here for a weekend getaway or a longer holiday, 
-              our guest houses are your home away from home — calm, comfortable, 
-              and just steps from the coast.
+              Enjoy ocean views, a sparkling pool, lush gardens, and the warm 
+              hospitality of coastal living. Whether you're here for a weekend 
+              getaway or a longer holiday, our guest houses are your home away 
+              from home — calm, comfortable, and just steps from the coast.
             </p>
           </motion.div>
         </div>

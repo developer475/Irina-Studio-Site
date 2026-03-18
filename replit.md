@@ -2,7 +2,7 @@
 
 ## Overview
 
-Irina Studio is a **coastal lifestyle brand** website that combines two businesses under one umbrella: **Irina House** (coastal holiday guest houses with complimentary yoga) and **Irina Floating Dress** (fine-art photography). The website serves as a brand portfolio and enquiry-driven platform, not an e-commerce site. Irina House offers two private self-catering guest houses on the South Coast with ocean views, a pool, and yoga as an optional add-on for guests.
+Irina Studio is a **coastal lifestyle brand** website that combines two businesses under one umbrella: **Irina House** (coastal holiday guest houses — 2-bedroom and 1-bedroom units — with complimentary yoga) and **Irina Flying Dress** (fine-art photography). The website serves as a brand portfolio and enquiry-driven platform, not an e-commerce site. Irina House offers two private self-catering guest houses on the South Coast with ocean views, a pool, and yoga as an optional add-on for guests.
 
 **Brand Positioning**: "A coastal space for movement, art, and feminine expression"
 
