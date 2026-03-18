@@ -3,12 +3,12 @@ import { motion } from "framer-motion";
 import { ArrowRight, Heart, Sparkles, Leaf, Calendar } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Layout } from "@/components/Layout";
-import yogaHero from "@/assets/images/yoga-hero.png";
-import yoga1 from "@/assets/images/yoga-1.png";
-import yoga2 from "@/assets/images/yoga-2.png";
-import yoga3 from "@/assets/images/yoga-3.png";
-import userYoga1 from "@/assets/images/user-yoga-1.jpeg";
-import userYoga2 from "@/assets/images/user-yoga-2.jpeg";
+import yogaHero from "@assets/704720598_1773817071761.jpg";
+import yoga1 from "@assets/427437507_1773818619436.jpg";
+import yoga2 from "@assets/449291016_1773818619438.jpg";
+import yoga3 from "@assets/545588686_1773818640486.jpg";
+import userYoga1 from "@assets/449291016_1773818619438.jpg";
+import userYoga2 from "@assets/427437507_1773818619436.jpg";
 
 const fadeInUp = {
   initial: { opacity: 0, y: 30 },
