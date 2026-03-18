@@ -5,7 +5,7 @@ import { SiInstagram } from "react-icons/si";
 import { Button } from "@/components/ui/button";
 import { Layout } from "@/components/Layout";
 import heroMain from "@/assets/images/hero-main.png";
-import yogaHero from "@assets/IMG_3893_1770704092438.jpg";
+import yogaHero from "@assets/704720598_1773817071761.jpg";
 import floatingDressHero from "@assets/Facetune_13-11-2025-19-52-04_1770704092436.jpg";
 
 const fadeInUp = {
