@@ -83,7 +83,6 @@ export default function Home() {
           </div>
         </motion.div>
       </section>
-
       <section className="py-20 sm:py-28 px-4 bg-background">
         <div className="max-w-4xl mx-auto text-center">
           <motion.h2
@@ -109,7 +108,6 @@ export default function Home() {
           </motion.p>
         </div>
       </section>
-
       <section className="py-16 sm:py-24 px-4 bg-card">
         <div className="max-w-7xl mx-auto">
           <div className="grid md:grid-cols-2 gap-8 lg:gap-12">
@@ -190,7 +188,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       <section className="py-20 sm:py-28 px-4 bg-background">
         <div className="max-w-4xl mx-auto text-center">
           <motion.h2
@@ -225,12 +222,11 @@ export default function Home() {
               data-testid="link-instagram-home"
             >
               <SiInstagram className="h-6 w-6" />
-              <span className="font-medium">@irinastudio</span>
+              <span className="font-medium">@livax75</span>
             </a>
           </motion.div>
         </div>
       </section>
-
       <section className="py-20 sm:py-28 px-4 bg-accent/30">
         <div className="max-w-4xl mx-auto text-center">
           <motion.h2
