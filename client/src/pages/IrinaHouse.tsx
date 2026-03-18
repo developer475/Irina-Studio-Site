@@ -8,7 +8,7 @@ import yoga1 from "@assets/427437507_1773818619436.jpg";
 import yoga2 from "@assets/449291016_1773818619438.jpg";
 import yoga3 from "@assets/545588686_1773818640486.jpg";
 import userYoga1 from "@assets/449292917_1773818935205.jpg";
-import userYoga2 from "@assets/427437507_1773818619436.jpg";
+import userYoga2 from "@assets/545588685_1773818987272.jpg";
 
 const fadeInUp = {
   initial: { opacity: 0, y: 30 },
