@@ -258,7 +258,7 @@ export default function Contact() {
                   data-testid="link-instagram-contact"
                 >
                   <SiInstagram className="h-6 w-6" />
-                  <span className="font-medium">@irinastudio</span>
+                  <span className="font-medium">@livax75</span>
                 </a>
               </div>
 
